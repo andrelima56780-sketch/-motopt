@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MOTO // PT — Garagem, Estilos & Comparador</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">MOTO<span>//</span>PT</a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menu">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#catalogo">Garagem</a>
+        <a href="#comparador">Comparador</a>
+        <a href="#guias">Guias</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <span class="badge">PORTAL EDITORIAL · @WEB_STUDIOPT</span>
+      <h1>ESCOLHE POR MARCA, CATEGORIA E FICHA TÉCNICA</h1>
+      <p>Explora modelos organizados por marca, estilo de condução e especificações reais, com comparação direta e guias práticos.</p>
+      <div class="hero-actions">
+        <a href="#catalogo" class="btn btn-primary">Explorar Garagem</a>
+        <a href="#comparador" class="btn btn-secondary">Comparar Motas</a>
+      </div>
+      <div class="hero-stats">
+  <div><strong id="brandsCount">8</strong><span>Marcas</span></div>
+  <div><strong id="stylesCount">6</strong><span>Estilos</span></div>
+  <div><strong>100%</strong><span>Interativo</span></div>
+</div>
+  </section>
+
+  <section class="section" id="catalogo">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">GARAGEM & ESPECIFICAÇÕES</span>
+          <h2>ESCOLHE POR MARCA E CATEGORIA</h2>
+        </div>
+        <div class="search-box">
+          <input type="text" id="searchInput" placeholder="Pesquisar modelo ou marca...">
+        </div>
+      </div>
+
+      <div class="brand-grid" id="brandsGrid"></div>
+
+      <div class="flow-bar">
+        <div class="flow-status" id="flowStatus">Passo 1: Seleciona o <strong>símbolo de uma marca</strong>.</div>
+        <button class="filter-btn" id="showAllBtn" type="button">Ver Todas as Motas</button>
+      </div>
+
+      <div class="filters" id="categoryFilters"></div>
+      <div class="bikes-grid" id="bikesGrid"></div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="comparador">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">LADO A LADO</span>
+          <h2>COMPARADOR DE MOTAS</h2>
+        </div>
+        <p class="section-desc">Compara cilindrada, potência, binário, peso, altura do assento e consumo entre dois modelos.</p>
+      </div>
+
+      <div class="compare-controls">
+        <div class="select-group">
+          <label for="bikeSelectA">Mota A</label>
+          <select id="bikeSelectA"></select>
+        </div>
+        <div class="vs-badge">VS</div>
+        <div class="select-group">
+          <label for="bikeSelectB">Mota B</label>
+          <select id="bikeSelectB"></select>
+        </div>
+      </div>
+
+      <div class="compare-board" id="compareBoard"></div>
+    </div>
+  </section>
+
+  <section class="section" id="guias">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <span class="section-tag">CONHECIMENTO PRÁTICO</span>
+          <h2>GUIAS & MANUTENÇÃO</h2>
+        </div>
+        <p class="section-desc">Dicas diretas de manutenção, compra de usadas e equipamento diário.</p>
+      </div>
+      <div class="guides-grid" id="guidesGrid"></div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <a href="#" class="logo">MOTO<span>//</span>PT</a>
+        <p class="footer-text">Projeto editorial de motociclismo — garagem, fichas técnicas e comparação.</p>
+      </div>
+      <p class="footer-credit">Desenvolvido por <a href="#catalogo">@web_studiopt</a></p>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="detailModal">
+    <div class="modal-card">
+      <button class="modal-close" id="closeModal" type="button" aria-label="Fechar">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
